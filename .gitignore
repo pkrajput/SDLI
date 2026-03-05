@@ -1,0 +1,44 @@
+# API keys and secrets
+config.yaml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+env/
+risk_exp/.venv/
+
+# Generated outputs (large, reproducible)
+risk_exp/output/
+risk_exp/output_2/
+
+# Paper and results (separate repo)
+ACM_ASE/
+explain_results/
+experiments/
+
+# HuggingFace cache
+data/secb_hf/.cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+secbench_run.log
+
+# Cursor
+.cursor/
+agent-transcripts/
